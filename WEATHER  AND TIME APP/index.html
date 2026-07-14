@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather & Time App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🌈 Full page background + effects layers -->
+  <div id="weather-background"></div>
+  <div id="weather-effects"></div>
+
+  <!-- 🌤️ App Card -->
+  <main class="app">
+    <header class="top">
+      <h1 id="app-title">Weather & Time App</h1>
+      <div id="time" aria-live="polite">--:--:--</div>
+      <div id="greeting">Hello!</div>
+    </header>
+
+    <section class="weather-card">
+      <div class="location"><span id="city">Your City</span></div>
+      <div class="temp">
+        <span id="temperature">--°C</span>
+        <span id="conditions">--</span>
+      </div>
+      <div class="search">
+        <input id="city-input" type="text" placeholder="Enter city name (e.g., London)" />
+        <button id="search-btn">Search</button>
+      </div>
+    </section>
+
+    <footer class="notes">
+      <small>Clock and greeting work offline. Live weather needs internet.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
